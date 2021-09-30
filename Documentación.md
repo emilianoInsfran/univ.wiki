@@ -1,4 +1,4 @@
-## Procedimiento para levantar la pagina localmente 
+## Procedimiento para levantar la webpage localmente 
 
 * Instalar Node: https://nodejs.org/es/download/
 * Instalar angular CLI: https://angular.io/cli
